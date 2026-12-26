@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.jpg" alt="GraphicsGadgetLab ORIGO Banner" width="100%" />
+</p>
+
 ## Hi there 👋
 
 <!--
